@@ -14,3 +14,4 @@ Início com busca "O que você precisa resolver?" · Setores (ficha com local, h
 - `js/app.js`, `css/styles.css`, `index.html` — interface.
 - Testes: `node --test`.
 - Design, plano e revisões: `docs/superpowers/`.
+- Escopo, planejamento e construção: [`docs/escopo-planejamento-construcao.md`](docs/escopo-planejamento-construcao.md).
